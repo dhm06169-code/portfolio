@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="19.3193" height="16.9156" viewBox="0 0 19.3193 16.9156" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 1215875701">
+<g id="Vector">
+<use xlink:href="#stroke0_0_1224" fill="#FFC700"/>
+<mask id="stroke1_0_1224" fill="white">
+<use xlink:href="#stroke0_0_1224"/>
+</mask>
+<path d="M2.51001 13.3434L3.3476 14.1989C5.86242 17.0472 10.175 15.4771 13.5842 12.0119C16.9934 8.54679 18.3609 4.57469 15.3206 1.75602L14.4542 0.867003" stroke-width="2.21845" stroke="black" mask="url(#stroke1_0_1224)"/>
+</g>
+<g id="Group 379">
+<path id="Vector_2" d="M5.18661 3.79212C8.53827 0.377936 12.7679 -0.937735 14.6327 1.09283C16.4974 2.76187 15.2932 7.05407 11.9416 10.4954C8.76932 13.9368 4.36024 15.228 2.49549 13.3768C0.630739 11.5257 1.83495 7.2362 5.18661 3.79212Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+<g id="Vector_3">
+<use xlink:href="#stroke2_0_1224" fill="#FFF500"/>
+<mask id="stroke3_0_1224" fill="white">
+<use xlink:href="#stroke2_0_1224"/>
+</mask>
+<path d="M5.19098 3.71346C8.57497 0.250943 12.8454 -1.08335 14.7282 0.97596C16.6109 2.66862 15.3951 7.02158 12.0111 10.5117C8.80825 14.0017 4.35664 15.3112 2.47391 13.4338C0.591169 11.5565 1.80699 7.20629 5.19098 3.71346Z" stroke-width="2.21845" stroke="black" mask="url(#stroke3_0_1224)"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_1224" d="M2.51001 13.3434L3.3476 14.1989C5.86242 17.0472 10.175 15.4771 13.5842 12.0119C16.9934 8.54679 18.3609 4.57469 15.3206 1.75602L14.4542 0.867003"/>
+<path id="stroke2_0_1224" d="M5.19098 3.71345C8.57497 0.250943 12.8454 -1.08335 14.7282 0.97596C16.6109 2.66862 15.3951 7.02158 12.0111 10.5117C8.80825 14.0017 4.35664 15.3112 2.47391 13.4338C0.591169 11.5565 1.80699 7.20629 5.19098 3.71345Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</defs>
+</svg>
